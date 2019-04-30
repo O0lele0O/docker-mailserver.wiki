@@ -1,6 +1,7 @@
 # 备份下 docker-compose.yml
 
-`version: '2'
+```
+version: '2'
 services:
   mail:
     image: tvial/docker-mailserver:latest
@@ -33,4 +34,5 @@ volumes:
   maildata:
     driver: local
   mailstate:
-    driver: local`
+    driver: local
+```
